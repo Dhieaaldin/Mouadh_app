@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.mouadh.smarthabittracker.app-merged_res-46:/navigation_nav_graph.xml.flat",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.mouadh.smarthabittracker.app-merged_res-46:/layout_activity_main.xml.flat",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.mouadh.smarthabittracker.app-merged_res-46:/layout_fragment_statistics.xml.flat",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/layout/fragment_statistics.xml"
+    },
+    {
+        "merged": "com.mouadh.smarthabittracker.app-merged_res-46:/drawable_ic_input_add.xml.flat",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/drawable/ic_input_add.xml"
+    },
+    {
+        "merged": "com.mouadh.smarthabittracker.app-merged_res-46:/layout_item_habit.xml.flat",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/layout/item_habit.xml"
+    },
+    {
+        "merged": "com.mouadh.smarthabittracker.app-merged_res-46:/xml_data_extraction_rules.xml.flat",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.mouadh.smarthabittracker.app-merged_res-46:/layout_fragment_add_edit_habit.xml.flat",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/layout/fragment_add_edit_habit.xml"
+    },
+    {
+        "merged": "com.mouadh.smarthabittracker.app-merged_res-46:/layout_fragment_home.xml.flat",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.mouadh.smarthabittracker.app-merged_res-46:/xml_backup_rules.xml.flat",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/xml/backup_rules.xml"
+    }
+]

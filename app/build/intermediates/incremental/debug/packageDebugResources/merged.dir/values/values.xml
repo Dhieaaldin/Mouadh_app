@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="add_habit_title">Add Habit</string>
+    <string name="app_name">Smart Habit Tracker</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm_delete">Are you sure you want to delete this habit?</string>
+    <string name="delete">Delete</string>
+    <string name="edit_habit_title">Edit Habit</string>
+    <string name="habit_desc_hint">Description</string>
+    <string name="habit_title_hint">Habit Title</string>
+    <string name="save">Save</string>
+    <string name="statistics">Statistics</string>
+    <string name="welcome_message">Welcome</string>
+    <style name="Base.Theme.SmartHabitTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        
+         <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+    </style>
+    <style name="Theme.SmartHabitTracker" parent="Base.Theme.SmartHabitTracker"/>
+</resources>

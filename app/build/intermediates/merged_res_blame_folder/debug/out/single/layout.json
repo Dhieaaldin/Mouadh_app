@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.mouadh.smarthabittracker.app-mergeDebugResources-45:/layout/fragment_add_edit_habit.xml",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/layout/fragment_add_edit_habit.xml"
+    },
+    {
+        "merged": "com.mouadh.smarthabittracker.app-mergeDebugResources-45:/layout/fragment_statistics.xml",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/layout/fragment_statistics.xml"
+    },
+    {
+        "merged": "com.mouadh.smarthabittracker.app-mergeDebugResources-45:/layout/item_habit.xml",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/layout/item_habit.xml"
+    },
+    {
+        "merged": "com.mouadh.smarthabittracker.app-mergeDebugResources-45:/layout/activity_main.xml",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.mouadh.smarthabittracker.app-mergeDebugResources-45:/layout/fragment_home.xml",
+        "source": "com.mouadh.smarthabittracker.app-main-48:/layout/fragment_home.xml"
+    }
+]
